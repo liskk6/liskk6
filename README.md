@@ -9,4 +9,4 @@
 
 **Connect**
 - [LinkedIn](https://www.linkedin.com/in/artem-kohut/)
-- Email: artemkogut15@gmail.com
+
